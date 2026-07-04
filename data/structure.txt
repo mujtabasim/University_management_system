@@ -1,0 +1,43 @@
+UniversityManagementSystem/
+├─ src/
+│  ├─ app/
+│  │  └─ MainApp.java
+│  ├─ controllers/
+│  │  ├─ MainController.java
+│  │  ├─ DashboardController.java
+│  │  ├─ StudentController.java
+│  │  ├─ FacultyController.java
+│  │  ├─ CourseController.java
+│  │  ├─ EnrollmentController.java
+│  │  └─ DepartmentController.java
+│  ├─ filehandling/
+│  │  └─ FileManager.java
+│  ├─ interfaces/
+│  │  └─ Manageable.java
+│  ├─ models/
+│  │  ├─ Person.java
+│  │  ├─ Student.java
+│  │  ├─ UndergraduateStudent.java
+│  │  ├─ PostgraduateStudent.java
+│  │  ├─ Faculty.java
+│  │  ├─ Staff.java
+│  │  ├─ Course.java
+│  │  ├─ Enrollment.java
+│  │  └─ Department.java
+│  └─ module-info.java
+├─ resources/
+│  └─ fxml/
+│     ├─ main.fxml
+│     ├─ dashboard.fxml
+│     ├─ students.fxml
+│     ├─ faculty.fxml
+│     ├─ courses.fxml
+│     ├─ enrollments.fxml
+│     └─ departments.fxml
+├─ data/
+│  ├─ students.txt
+│  ├─ faculty.txt
+│  ├─ courses.txt
+│  ├─ enrollments.txt
+│  └─ departments.txt
+└─ README.md

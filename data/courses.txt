@@ -1,0 +1,2 @@
+CS-301|Data Structures|3|FAC-001|CS
+CS-302|Calculus|3|FAC-001|CS

@@ -1,0 +1,2 @@
+STU-001|Ali Hassan|ali@email.com|03001234567|BSCS-F23-101|3.7|3|Undergraduate|CS
+STU-003|Moazam|hi@hi.com|03219315177|2512453|3.9|2|Undergraduate|CS

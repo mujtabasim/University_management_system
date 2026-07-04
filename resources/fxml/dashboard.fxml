@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.DashboardController" spacing="18">
+    <padding><Insets top="24" right="24" bottom="24" left="24"/></padding>
+
+    <StackPane style="-fx-background-color: linear-gradient(to right, #0f172a, #1d4ed8); -fx-background-radius: 14; -fx-effect: dropshadow(gaussian, rgba(2,6,23,0.28), 22, 0.2, 0, 10);">
+        <HBox alignment="CENTER_LEFT" spacing="14" style="-fx-padding: 22;">
+            <VBox spacing="6" HBox.hgrow="ALWAYS">
+                <Label text="University Management System" style="-fx-text-fill: #cbd5e1; -fx-font-size: 12px; -fx-font-weight: 600;"/>
+                <Label text="Dashboard Overview" style="-fx-text-fill: white; -fx-font-size: 30px; -fx-font-weight: 800;"/>
+                <Label text="Real-time snapshot of records stored across core modules." style="-fx-text-fill: #dbeafe; -fx-font-size: 13px;"/>
+            </VBox>
+            <StackPane minWidth="96" minHeight="96" style="-fx-background-color: rgba(255,255,255,0.16); -fx-background-radius: 48; -fx-border-color: rgba(255,255,255,0.22); -fx-border-radius: 48;">
+                <Label text="UMS" style="-fx-text-fill: white; -fx-font-size: 22px; -fx-font-weight: 800;"/>
+            </StackPane>
+        </HBox>
+    </StackPane>
+
+    <GridPane hgap="16" vgap="16">
+        <VBox spacing="8" style="-fx-background-color: white; -fx-padding: 16; -fx-background-radius: 12; -fx-border-color: #e2e8f0; -fx-border-radius: 12;" GridPane.rowIndex="0" GridPane.columnIndex="0">
+            <Label text="Students" style="-fx-text-fill: #475569; -fx-font-size: 12px; -fx-font-weight: 700;"/>
+            <Label fx:id="studentsCount" text="0" style="-fx-text-fill: #0f172a; -fx-font-size: 34px; -fx-font-weight: 800;"/>
+            <Label text="Active records" style="-fx-text-fill: #64748b; -fx-font-size: 12px;"/>
+        </VBox>
+
+        <VBox spacing="8" style="-fx-background-color: white; -fx-padding: 16; -fx-background-radius: 12; -fx-border-color: #e2e8f0; -fx-border-radius: 12;" GridPane.rowIndex="0" GridPane.columnIndex="1">
+            <Label text="Faculty" style="-fx-text-fill: #475569; -fx-font-size: 12px; -fx-font-weight: 700;"/>
+            <Label fx:id="facultyCount" text="0" style="-fx-text-fill: #0f172a; -fx-font-size: 34px; -fx-font-weight: 800;"/>
+            <Label text="Teaching staff" style="-fx-text-fill: #64748b; -fx-font-size: 12px;"/>
+        </VBox>
+
+        <VBox spacing="8" style="-fx-background-color: white; -fx-padding: 16; -fx-background-radius: 12; -fx-border-color: #e2e8f0; -fx-border-radius: 12;" GridPane.rowIndex="1" GridPane.columnIndex="0">
+            <Label text="Courses" style="-fx-text-fill: #475569; -fx-font-size: 12px; -fx-font-weight: 700;"/>
+            <Label fx:id="coursesCount" text="0" style="-fx-text-fill: #0f172a; -fx-font-size: 34px; -fx-font-weight: 800;"/>
+            <Label text="Available modules" style="-fx-text-fill: #64748b; -fx-font-size: 12px;"/>
+        </VBox>
+
+        <VBox spacing="8" style="-fx-background-color: white; -fx-padding: 16; -fx-background-radius: 12; -fx-border-color: #e2e8f0; -fx-border-radius: 12;" GridPane.rowIndex="1" GridPane.columnIndex="1">
+            <Label text="Departments" style="-fx-text-fill: #475569; -fx-font-size: 12px; -fx-font-weight: 700;"/>
+            <Label fx:id="departmentsCount" text="0" style="-fx-text-fill: #0f172a; -fx-font-size: 34px; -fx-font-weight: 800;"/>
+            <Label text="Academic divisions" style="-fx-text-fill: #64748b; -fx-font-size: 12px;"/>
+        </VBox>
+    </GridPane>
+</VBox>
